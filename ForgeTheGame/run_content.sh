@@ -1,0 +1,1 @@
+GDK_BACKEND=x11 dotnet mgcb-editor Content/Content.mgcb
