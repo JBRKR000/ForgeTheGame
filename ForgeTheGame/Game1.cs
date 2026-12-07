@@ -1,4 +1,5 @@
-﻿using Microsoft.Xna.Framework;
+﻿using ForgeTheGame.Tiles;
+using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework.Input;
 
@@ -26,6 +27,8 @@ public class Game1 : Game
     protected override void LoadContent()
     {
         _spriteBatch = new SpriteBatch(GraphicsDevice);
+        TileLoader.DeserializeTiles();
+
 
         // TODO: use this.Content to load your game content here
     }
