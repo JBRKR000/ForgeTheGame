@@ -1,13 +1,10 @@
  [
     {
       "id": 1,
-      "texture": "floor_module.png",
+      "texture": "floor_module",
       "anchor": [
         32,
         16
       ]
-    },
-   {
-     
-   }
+    }
   ]
